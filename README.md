@@ -1,2 +1,2 @@
-# google-sheet-data_chatbot
-this chat bot help in fetching data from google sheet as an Agent......
+# interview preperation ai agent 
+An interview preparation AI agent is a goal-driven AI system that configures a mock-interview persona from a job description and resume, conducts adaptive or scripted practice rounds, and scores answers with actionable feedback. Unlike a plain chatbot where you have to invent prompts and manually ask for critiques, it tracks conversation state across a session and runs structured evaluation loops.
